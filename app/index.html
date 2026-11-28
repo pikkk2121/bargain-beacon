@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday &amp; Cyber Monday deals, checked by hand</title>
+<meta name="description" content="21 real Black Friday and Cyber Monday deals, each checked at its store or in a deals source on Nov 28, 2026, with an honest read of whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/">Bargain Beacon</a>
+    <p class="tagline">Black Friday &amp; Cyber Monday deals, checked by hand — not by hype.</p>
+  </div>
+</header>
+
+<main id="app">
+  <section class="controls" aria-label="Find a deal">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+    </label>
+    <div class="filters">
+      <fieldset class="chip-row" id="category-chips">
+        <legend>Category</legend>
+      </fieldset>
+      <div class="selects">
+        <label>Store
+          <select id="store-filter"></select>
+        </label>
+        <label>Discount
+          <select id="discount-filter">
+            <option value="0">Any discount</option>
+            <option value="20">20% off or more</option>
+            <option value="40">40% off or more</option>
+            <option value="50">50% off or more</option>
+          </select>
+        </label>
+        <label>Sort
+          <select id="sort">
+            <option value="discount">Biggest discount first</option>
+            <option value="saving">Biggest saving first</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <p class="count" id="count" role="status"></p>
+  </section>
+
+  <section class="board" id="board" aria-label="Deals"></section>
+
+  <section class="detail" id="detail" hidden></section>
+
+  <p class="empty" id="empty" hidden>No deal matches that search. Try a different word, or clear a filter.</p>
+</main>
+
+<footer class="foot">
+  <p><strong>How we check.</strong> Every price here was read from the store or from a deals source that names the store, on Nov 28, 2026. Each deal shows when it was checked and where. Prices move fast this weekend — open the store link and confirm the price before you pay.</p>
+  <p><strong>What the badges mean.</strong> <span class="badge badge-new-low">New low</span> is the lowest price the item has hit. <span class="badge badge-strong">Strong deal</span> is a deep cut, well below its usual price. <span class="badge badge-routine">Routine cut</span> is a real cut, but a modest one.</p>
+  <p class="fine">Bargain Beacon is an independent deal board. Store names and product names belong to their owners; links go to the stores themselves. Prices in US dollars.</p>
+</footer>
+</body>
+</html>
